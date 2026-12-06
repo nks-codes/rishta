@@ -42,9 +42,11 @@ jobs:
           flutter-version: '3.50.1'
           channel: 'stable'
           cache: true
-      - name: Create Android local.properties
-  run: |
-    echo "flutter.sdk=$FLUTTER_ROOT" > android/local.properties
+
+            - name: Create Android local.properties
+        run: |
+          echo "flutter.sdk=$FLUTTER_ROOT" > android/local.properties
+
       - name: Verify Flutter and Dart versions
         run: flutter --version
 
